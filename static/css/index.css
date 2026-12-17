@@ -55,12 +55,25 @@ a:hover {
 }
 
 .site-header h1 {
-  margin: 0 auto 26px;
+  margin: 0 auto 12px;
   max-width: 18em;
   font-size: clamp(28px, 3.2vw, 44px);
   font-weight: 650;
   letter-spacing: -0.03em;
   line-height: 1.15;
+}
+
+.acceptance {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 300;
+  line-height: 1.45;
+}
+
+.acceptance strong {
+  font-weight: 700;
 }
 
 .authors {
@@ -497,7 +510,6 @@ a:hover {
   }
 
   html.layout-stacked .site-header h1 {
-    margin-bottom: 2.8svh;
     font-size: 5svh;
   }
 
